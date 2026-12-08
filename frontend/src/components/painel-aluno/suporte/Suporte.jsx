@@ -33,48 +33,6 @@ export function Suporte() {
                             </a>
                         </li>
 
-                        <li className={styles.item}>
-                            <h2 className={styles.itemTitulo}>Encontro semanal</h2>
-                            <p className={styles.texto}>
-                                ENCONTRO SEMANAL: TODA QUARTA- FEIRA 14H<br />
-                                Link da videochamada:{' '}
-                                <a
-                                    className={styles.link}
-                                    href="https://meet.google.com/auv-gquq-ozm"
-                                    target="_blank"
-                                    rel="noreferrer"
-                                >
-                                    meet.google.com/auv-gquq-ozm
-                                </a>
-                            </p>
-                        </li>
-
-                        <li className={styles.item}>
-                            <h2 className={styles.itemTitulo}>Suporte e direcionamento</h2>
-                            <p className={styles.texto}>
-                                Solicite o seu novo cronograma:
-                            </p>
-                            <a
-                                className={styles.link}
-                                href="https://forms.gle/VwkEJo8WRLMF11g99"
-                                target="_blank"
-                                rel="noreferrer"
-                            >
-                                Solicitar novo cronograma
-                            </a>
-                            <p className={styles.texto}>
-                                Deixe duas dúvidas aqui para serem sanadas nos encontros:
-                            </p>
-                            <a
-                                className={styles.link}
-                                href="https://forms.gle/gWqxtd7ao4ZGqMo9A"
-                                target="_blank"
-                                rel="noreferrer"
-                            >
-                                Enviar dúvidas para os encontros
-                            </a>
-                        </li>
-
                         {/* <li className={styles.item}>
                             <h2 className={styles.itemTitulo}>Mentoria Semanal</h2>
                             <p className={styles.texto}>
